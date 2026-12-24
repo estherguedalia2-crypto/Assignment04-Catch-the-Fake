@@ -1,0 +1,2 @@
+# Preserve the fixture bytes used for the cross-platform hash check.
+/tests/fixtures/synthetic/* text eol=lf

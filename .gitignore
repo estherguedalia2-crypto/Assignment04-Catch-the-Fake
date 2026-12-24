@@ -1,0 +1,53 @@
+# Allow reviewed deliverables by exact path. Everything else is ignored.
+/*
+!/.gitignore
+!/README.md
+!/RULES.md
+!/IMPLEMENTATION-DECISIONS.md
+!/scoreboard.csv
+!/debate.md
+!/debate.png
+
+!/tools/
+/tools/*
+!/tools/keyhash.py
+!/tools/score_turn.py
+
+!/agent-a/
+/agent-a/*
+!/agent-a/ROLE.md
+!/agent-a/keys/
+/agent-a/keys/*
+!/agent-a/keys/.gitkeep
+!/agent-a/turns/
+/agent-a/turns/*
+!/agent-a/turns/.gitkeep
+
+!/agent-b/
+/agent-b/*
+!/agent-b/ROLE.md
+!/agent-b/keys/
+/agent-b/keys/*
+!/agent-b/keys/.gitkeep
+!/agent-b/turns/
+/agent-b/turns/*
+!/agent-b/turns/.gitkeep
+
+# Add exact paths for approved messages and reviewed turn artifacts only
+# when the submission and transport policy is settled. Never force-add secrets.
+
+# Partner setup and exact synthetic software fixture paths.
+!/.gitattributes
+!/PARTNER-SETUP.md
+!/tests/
+/tests/*
+!/tests/fixtures/
+/tests/fixtures/*
+!/tests/fixtures/synthetic/
+/tests/fixtures/synthetic/*
+!/tests/fixtures/synthetic/key.json
+!/tests/fixtures/synthetic/answer.json
+!/tests/fixtures/synthetic/ruling.json
+!/tests/fixtures/synthetic/expected-score.json
+!/tests/fixtures/synthetic/expected-ruling-score.json
+!/tests/fixtures/synthetic/expected-sha256.txt

@@ -1,0 +1,13 @@
+{
+  "round": 1,
+  "faker": "agent-a",
+  "topic": "SYNTHETIC SOFTWARE TEST ONLY",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "synthetic color",
+      "fake": "The synthetic test object is blue.",
+      "truth": "The synthetic test object is green."
+    }
+  ]
+}
