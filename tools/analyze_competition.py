@@ -94,8 +94,12 @@ def write_graph(by_detector, destination, synthetic):
     from matplotlib import pyplot as plt
 
     figure, axis = plt.subplots(figsize=(7.5, 4.5), layout="constrained")
-    for agent, rounds in by_detector.items():
-        axis.plot(list(COUNTS), [float(rounds[r]["score"]) for r in COUNTS], marker="o", label=agent)
+    styles = (
+        dict(color="#176a92", marker="o", markersize=9, markerfacecolor="white", linewidth=3),
+        dict(color="#a04400", marker="D", markersize=4, linestyle="--", linewidth=1.5),
+    )
+    for (agent, rounds), style in zip(by_detector.items(), styles):
+        axis.plot(list(COUNTS), [float(rounds[r]["score"]) for r in COUNTS], label=agent, **style)
     title = "Detector scores by round"
     axis.set(title=f"Synthetic test · {title}" if synthetic else title,
              xlabel="Round difficulty (fakes per text)", ylabel="Score (0–10)", ylim=(-0.25, 10.25))

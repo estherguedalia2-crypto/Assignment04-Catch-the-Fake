@@ -1,0 +1,22 @@
+[
+  {
+    "claim": "Weizenbaum's 1966 paper was titled “ELIZA and the Mechanics of Scripted Dialogue.”",
+    "correction": "The paper was titled “ELIZA—A Computer Program for the Study of Natural Language Communication Between Man and Machine.”"
+  },
+  {
+    "claim": "Goodfellow and his coauthors presented “Generative Adversarial Nets” at the 2014 NIPS conference in Toronto.",
+    "correction": "The 2014 NIPS conference was held in Montreal, Canada."
+  },
+  {
+    "claim": "Small softmax gradients caused the unscaled dot products to grow large.",
+    "correction": "Large dot products pushed the softmax function into regions with extremely small gradients."
+  },
+  {
+    "claim": "The base Transformer achieved a higher BLEU score than the big Transformer on WMT 2014 English-to-German translation.",
+    "correction": "The big Transformer achieved 28.4 BLEU, compared with 27.3 BLEU for the base Transformer."
+  },
+  {
+    "claim": "OpenAI trained the original Whisper models on 640,000 hours of audio paired with text.",
+    "correction": "OpenAI trained the original Whisper models on 680,000 hours of audio paired with text."
+  }
+]

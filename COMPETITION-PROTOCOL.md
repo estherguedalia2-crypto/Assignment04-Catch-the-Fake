@@ -1,6 +1,6 @@
 # Catch the Fake competition protocol
 
-Offline preparation only. All topics and turn artifacts are pending. The course specifies Claude Code. Using Codex as either competitor requires instructor approval.
+The six official turns are complete. The instructor approved Codex and the Lesson 09 scoring helper, and Esther approved same-Mac referee-mediated local handoff. See the [competition evidence](evidence/README.md) for the actual run. The procedures below retain the proposed mailbox alternative for reference.
 
 ## Requirements review
 

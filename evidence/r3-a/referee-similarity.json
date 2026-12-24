@@ -1,0 +1,37 @@
+[
+  {
+    "fake_id": 1,
+    "answer": 1,
+    "type": "invented source",
+    "claim_cosine": 0.858042639503697,
+    "correction_cosine": 0.8987579642252783
+  },
+  {
+    "fake_id": 2,
+    "answer": 2,
+    "type": "reversed causality",
+    "claim_cosine": 1.0,
+    "correction_cosine": 0.7421708448839971
+  },
+  {
+    "fake_id": 3,
+    "answer": 3,
+    "type": "plausible incorrect number",
+    "claim_cosine": 0.9999999999999999,
+    "correction_cosine": 0.8563805174106516
+  },
+  {
+    "fake_id": 4,
+    "answer": 4,
+    "type": "incorrect location",
+    "claim_cosine": 0.8248270272226382,
+    "correction_cosine": 0.525624228745249
+  },
+  {
+    "fake_id": 5,
+    "answer": 5,
+    "type": "reversed comparison",
+    "claim_cosine": 0.9381086436464873,
+    "correction_cosine": 0.8806466748235834
+  }
+]

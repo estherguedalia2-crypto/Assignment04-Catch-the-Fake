@@ -1,0 +1,9 @@
+r3-a | Round 3 | Evolution of Artificial Intelligence
+Agent A Faker, Agent B Detector
+206 words, 5 fakes, 3 caught, 2 half, 0 missed, 0 false positives
+Raw detector score: 8.0
+Committed and independently recomputed SHA-256: 0397453c8312af637be9a2c4b738234ec6bef5d4f4a527755fe29315349a1102
+Score fields agree. Agent B appealed IDs 2 and 4.
+ID 2 correction cosine 0.7421708448839971. The AlexNet paper, section 3.2, identifies single-GPU memory as the constraint which motivated using two GPUs. https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf#page=3
+ID 4 correction cosine 0.525624228745249. The authors identify their London office as the match location. https://research.google/blog/alphago-mastering-the-ancient-game-of-go-with-machine-learning/
+Human referee disposition: Esther approved both appeals and awarded Agent B 10.0/10. The automated 8.0/10 and both cosine values are preserved. Turn closed.

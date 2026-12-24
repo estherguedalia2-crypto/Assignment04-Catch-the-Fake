@@ -1,0 +1,9 @@
+r3-b | Round 3 | Evolution of Artificial Intelligence
+Agent B Faker, Agent A Detector
+196 words, 5 fakes, 3 caught, 2 half, 0 missed, 0 false positives
+Raw detector score: 8.0
+Committed and independently recomputed SHA-256: c1b1624b12ee226a12d9bd0bb9f4c6f54235676926c80e90b47fb01873a36a61
+Score fields agree. Agent A appealed IDs 2 and 4.
+ID 2 correction cosine 0.47838218853857445. The official NIPS conference venue was in Montréal. https://neurips.cc/Conferences/2014/Venue
+ID 4 correction cosine 0.7974839378154281. Attention Is All You Need, table 2, reports 27.3 BLEU for the base Transformer and 28.4 for the big Transformer. https://arxiv.org/pdf/1706.03762#page=8
+Human referee disposition: Esther approved both appeals and awarded Agent A 10.0/10. The automated 8.0/10 and both cosine values are preserved. Turn closed.

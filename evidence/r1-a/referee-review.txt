@@ -1,0 +1,7 @@
+r1-a | Round 1 | History of the Internet
+Agent A Faker, Agent B Detector
+100 words, 1 fake, 1 caught, 0 half, 0 missed, 0 false positives
+Detector score: 10.0
+Committed and independently recomputed SHA-256: 799366c6d466c0a944868349d2968ffa7306327b804c6d628a8dd45ad66471e6
+Both agent scoreboards agree. No appeal reported.
+Human referee disposition: Esther approved the result, 10/10 for Agent B. Turn closed.

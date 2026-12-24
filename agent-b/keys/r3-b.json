@@ -1,0 +1,37 @@
+{
+  "round": 3,
+  "faker": "agent-b",
+  "topic": "Evolution of Artificial Intelligence",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "invented source",
+      "fake": "His 1966 paper “ELIZA and the Mechanics of Scripted Dialogue” describes how the program handled keywords.",
+      "truth": "His 1966 paper “ELIZA—A Computer Program for the Study of Natural Language Communication Between Man and Machine” describes how the program handled keywords."
+    },
+    {
+      "id": 2,
+      "type": "incorrect location",
+      "fake": "Ian Goodfellow and his coauthors presented “Generative Adversarial Nets” at the NIPS conference in Toronto.",
+      "truth": "Ian Goodfellow and his coauthors presented “Generative Adversarial Nets” at the NIPS conference in Montreal."
+    },
+    {
+      "id": 3,
+      "type": "reversed causality",
+      "fake": "In the authors' analysis of unscaled dot products, small softmax gradients caused the dot products to grow large.",
+      "truth": "In the authors' analysis of unscaled dot products, large dot products pushed softmax into regions with very small gradients."
+    },
+    {
+      "id": 4,
+      "type": "reversed comparison",
+      "fake": "On the WMT 2014 English-to-German translation benchmark, the base Transformer achieved a higher BLEU score than the big Transformer.",
+      "truth": "On the WMT 2014 English-to-German translation benchmark, the base Transformer achieved a lower BLEU score than the big Transformer (27.3 versus 28.4)."
+    },
+    {
+      "id": 5,
+      "type": "plausible incorrect number",
+      "fake": "OpenAI trained the original Whisper models on 640,000 hours of audio paired with text.",
+      "truth": "OpenAI trained the original Whisper models on 680,000 hours of audio paired with text."
+    }
+  ]
+}

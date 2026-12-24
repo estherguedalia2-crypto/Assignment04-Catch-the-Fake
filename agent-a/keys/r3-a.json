@@ -1,0 +1,37 @@
+{
+  "round": 3,
+  "faker": "agent-a",
+  "topic": "Evolution of Artificial Intelligence",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "invented source",
+      "fake": "His article in Mind bore the title “The Imitation Game and Mechanical Intelligence.”",
+      "truth": "His article in Mind bore the title “Computing Machinery and Intelligence.”"
+    },
+    {
+      "id": 2,
+      "type": "reversed causality",
+      "fake": "The decision to split AlexNet across two GPUs prompted its designers to increase the network beyond the capacity of a single GPU.",
+      "truth": "AlexNet was too large to fit on a single GPU, which prompted its designers to split it across two GPUs."
+    },
+    {
+      "id": 3,
+      "type": "plausible incorrect number",
+      "fake": "The 2012 AlexNet paper reported about 65 million parameters.",
+      "truth": "The 2012 AlexNet paper reported about 60 million parameters."
+    },
+    {
+      "id": 4,
+      "type": "incorrect location",
+      "fake": "Its five-game match against European Go champion Fan Hui took place in Paris in October 2015.",
+      "truth": "AlphaGo’s five-game match against Fan Hui took place in London in October 2015."
+    },
+    {
+      "id": 5,
+      "type": "reversed comparison",
+      "fake": "In the original BERT models, BERT-Base used more attention heads per layer than BERT-Large.",
+      "truth": "BERT-Base used fewer attention heads per layer than BERT-Large, with 12 versus 16."
+    }
+  ]
+}

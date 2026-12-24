@@ -2,11 +2,11 @@
 
 ## Course helper and local reference
 
-Part D page 51 references the classroom helper as `../Evals/judge_tools.py`. Slide h06 of `L09-Evals-Translation-Loop_slides.zip` (member `L08-Evals-Translation-Loop_slides.html`) calls it `../L08/judge_tools.py`. Slide b06 in that deck specifies normalized embeddings from multilingual MiniLM and dot product. Its setup prompt asks students to write the helper. No exact Lesson 08 file was found in the local course folders or in the ZIP members inspected. Instructor confirmation is pending.
+Part D page 51 references the classroom helper as `../Evals/judge_tools.py`. Slide h06 of `L09-Evals-Translation-Loop_slides.zip` (member `L08-Evals-Translation-Loop_slides.html`) calls it `../L08/judge_tools.py`. Slide b06 in that deck specifies normalized embeddings from multilingual MiniLM and dot product. Its setup prompt asks students to write the helper. No exact Lesson 08 file was found in the local course folders or in the ZIP members inspected. Esther confirmed instructor approval to use the local Lesson 09 reference for official play.
 
 The existing scorer imports `embed_texts` and `cosine_similarity` from the local Lesson 09 helper. It uses the same model family as b06, computes cosine by dividing the dot product by the vector norms, and loads a pinned snapshot on CPU in offline mode. This establishes agreement with the documented cosine method. Source identity with the Lesson 08 file remains unverified. No alternate model or similarity method was introduced.
 
-These fingerprints identify the **Lesson 09 reference tested locally**. Use them only if the instructor confirms this reference. If the instructor supplies a different helper, stop and review its API, dependencies, and fixture output before using it with the scorer.
+These fingerprints identify the **Lesson 09 reference tested locally**. These are the fingerprints used in the official turns. If the instructor supplies a different helper, stop and review its API, dependencies, and fixture output before using it with the scorer.
 
 | File | SHA-256 |
 | --- | --- |
@@ -19,7 +19,7 @@ These fingerprints identify the **Lesson 09 reference tested locally**. Use them
 
 ## Before running
 
-Once approved, obtain the helper files through the agreed course channel. Place them together in a local `course-helper/` folder, which Git ignores. Use an existing compatible virtual environment or prepare `.venv/` from approved platform-specific wheels using offline installation. Check the interpreter and package versions against the list above. Use an existing cache or a separately approved local copy under `model-cache/`. There were no downloads or installations in Phase 8A.
+Obtain the approved helper files through the agreed course channel. Place them together in a local `course-helper/` folder, which Git ignores. Use an existing compatible virtual environment or prepare `.venv/` from approved platform-specific wheels using offline installation. Check the interpreter and package versions against the list above. Use an existing cache or a separately approved local copy under `model-cache/`. There were no downloads or installations in Phase 8A.
 
 Commands below assume the project root as the current directory and a prepared `.venv/`. Substitute your own local relative paths if needed.
 

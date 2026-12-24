@@ -4,3 +4,6 @@
 # Preserve revealed key bytes if their exact paths are approved for submission.
 /agent-a/keys/*.json -text
 /agent-b/keys/*.json -text
+
+# The original detector replies use Markdown hard line breaks.
+evidence/*/05-detector-verification.md whitespace=-blank-at-eol

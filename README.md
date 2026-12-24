@@ -1,43 +1,26 @@
-# Assignment 04 – Catch the Fake
+# Assignment 04 — Catch the Fake
 
-Two students oversee two agents that alternate planting and detecting factual errors over three rounds. The rules follow Part D, printed pages 47–52 of the Lesson 09 booklet, and slides h02–h07 of the Lesson 09 deck, in the HTML member `L08-Evals-Translation-Loop_slides.html` of `L09-Evals-Translation-Loop_slides.zip`.
+Six official turns are complete. Agent A and Agent B each scored **30/30** as detector, with **zero false positives** each. The published tie-break leaves a tie. The automated totals before referee review were **23/30 for Agent A** and **28/30 for Agent B**. Esther accepted five factually correct answers that the automated correction threshold had classified as half credit.
 
-- [RULES.md](RULES.md) defines the competition.
-- [Agent A](agent-a/ROLE.md) and [Agent B](agent-b/ROLE.md) have mirrored roles and their own `keys/` and `turns/`.
-- `tools/` contains the two required offline CLIs and the supplemental analysis tool.
-- [scoreboard.csv](scoreboard.csv) has the course header and awaits verified turns.
-- [debate.md](debate.md) is the analysis template. Generate `debate.png` after play.
-- [Implementation decisions](IMPLEMENTATION-DECISIONS.md) records open questions and script verification checks.
+![Final detector scores. Both agents scored 10 in each round.](debate.png)
 
-## Proposed two-computer setup
+- [Final scoreboard](scoreboard.csv), [numerical analysis and appeals](debate.md), and [verified manifest](VERIFIED-TURNS.json).
+- [Evidence index](evidence/README.md) with all six texts, revealed keys, exact detector replies, raw scores, and independent SHA-256 verification.
+- [Rules](RULES.md), [competition protocol](COMPETITION-PROTOCOL.md), and [offline helper setup](PARTNER-SETUP.md).
+- [Pages 47–52 audit and partner handoff](HANDOFF.md).
 
-Run one agent per computer with separate accounts or local session stores. Use fresh sessions without shared memory or synced workspaces. Each agent accesses its own keys and turns plus approved shared messages. The faker holds its unrevealed key and sends the digest before the text. The detector receives the full key with the score and verifies it. The course offers a GitHub mailbox for two computers. Confirm the transport before play and keep credentials and private session state outside shared storage.
+## How the competition ran
 
-The slides specify Claude Code. Codex is available for project preparation. Instructor approval is required before using Codex for either competitor.
+The instructor approved Codex and the local Lesson 09 scoring helper, as confirmed by Esther. Esther refereed a same-Mac local handoff between two separate Codex setups. Both passed synthetic file-access and network checks before play. Each turn used a fresh context in its agent’s separate session store. The detector could access the current turn materials, with web search and shell network access disabled. The commitment was delivered before the text, and the original key was revealed with the score after the detector replied. Both agents recorded the raw score. Esther reviewed and closed every turn.
 
-Git tracks only paths explicitly allowed in `.gitignore`. Per-agent key and turn directories contain tracked placeholder paths and ignore their working contents. The legacy root `keys/` and `turns/` are ignored. Review the contents of every file before staging. Add exact paths only for approved mailbox messages, reviewed turn texts, verified revealed keys, and submission screenshots. See [COMPETITION-PROTOCOL.md](COMPETITION-PROTOCOL.md).
+| Round | Topic | Turns |
+| --- | --- | --- |
+| 1 | History of the Internet | [r1-a](evidence/r1-a/referee-review.txt), [r1-b](evidence/r1-b/referee-review.txt) |
+| 2 | History of Apple | [r2-a](evidence/r2-a/referee-review.txt), [r2-b](evidence/r2-b/referee-review.txt) |
+| 3 | Evolution of Artificial Intelligence | [r3-a](evidence/r3-a/referee-review.txt), [r3-b](evidence/r3-b/referee-review.txt) |
 
-## Project checklist
+## Screenshots and submission status
 
-- [x] Document official rules and mirrored roles, create per-agent directories, and set the scoreboard header.
-- [ ] TODO Confirm tool identity, scoring edge cases, runtime, transport, and submission scope.
-- [x] Implement the two Python tools and verify them with offline synthetic software tests.
-- [ ] TODO Check isolation and transport with dummy data before introducing competition keys.
-- [ ] TODO Run the six official turns. Preserve approved evidence of the commitment, answer, score, reveal, verification, and any appeal.
-- [ ] TODO Reconcile scores and record referee decisions. Calculate totals and apply the published tie-break.
-- [ ] TODO Produce `debate.png` and complete the metrics, tables, and reflections in `debate.md`.
-- [ ] TODO Review the submission for private material. Submit the private GitHub repository link with both students' genuine contributions in commit history.
+The figure above was generated from the six approved results. Original competition screenshots are pending. The repository contains genuine text evidence, including the [final-turn handoff log](evidence/r3-b/handoff.log) and [detector verification](evidence/r3-b/05-detector-verification.md).
 
-## Assignment 04 submission
-
-Due **December 30, 2026 at 23:59**, as listed in the [Assignment 04 submission activity](https://lemida.biu.ac.il/mod/assign/view.php?id=3344949). Part D is the pair competition. The classroom exercise and optional bonus have separate activities.
-
-Submit the private repository link through the Assignment 04 activity. The checked submission includes the rules, Python tools, both agent folders, six turn texts and revealed keys, the completed scoreboard, `debate.png`, `debate.md`, and this README with actual screenshots. Both partners must contribute code and push from their own accounts so the joint work is visible in Git history.
-
-### Competition screenshots
-
-TODO Embed reviewed screenshots from the real competition and caption what each demonstrates. Suggested captures show an ordered commitment and reveal with digest verification and the completed scoreboard or graph. Part D requires screenshots in the README and gives no fixed count. Capture actual work, redact credentials and unrelated private material, and keep all unrevealed keys out of the images.
-
-## Run the tools locally
-
-Use [PARTNER-SETUP.md](PARTNER-SETUP.md) for helper fingerprints, platform-specific commands, and the synthetic verification procedure. The optional `--adjudication RULINGS.json` flag uses the sidecar schema documented in [scoring conventions](IMPLEMENTATION-DECISIONS.md#phase-6-scoring-conventions).
+Roni’s independent code push, testing and review are pending. Each partner should confirm their own contribution and reflection. Moodle submission remains pending. Part D uses the separate [Assignment 04 activity](https://lemida.biu.ac.il/mod/assign/view.php?id=3344949), with the deadline recorded as **December 30, 2026 at 23:59**.

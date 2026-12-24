@@ -1,0 +1,4 @@
+[
+  {"answer":2,"actor":"referee","decision":"accept_correction","reason":"Esther approved the appeal. The official NIPS 2014 venue record confirms Montréal. https://neurips.cc/Conferences/2014/Venue"},
+  {"answer":4,"actor":"referee","decision":"accept_correction","reason":"Esther approved the appeal. Table 2 of Attention Is All You Need reports 27.3 BLEU for the base Transformer and 28.4 for the big Transformer on WMT 2014 English-to-German. https://arxiv.org/pdf/1706.03762#page=8"}
+]

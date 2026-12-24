@@ -1,0 +1,22 @@
+[
+  {
+    "claim": "Turing’s 1950 article in Mind was titled “The Imitation Game and Mechanical Intelligence.”",
+    "correction": "The article was titled “Computing Machinery and Intelligence.”"
+  },
+  {
+    "claim": "The decision to split AlexNet across two GPUs prompted its designers to increase the network beyond the capacity of a single GPU.",
+    "correction": "The desired network exceeded the memory capacity of a single GPU, prompting its designers to split it across two GPUs."
+  },
+  {
+    "claim": "The 2012 AlexNet paper reported about 65 million parameters.",
+    "correction": "The paper reported 60 million parameters."
+  },
+  {
+    "claim": "AlphaGo’s October 2015 match against Fan Hui took place in Paris.",
+    "correction": "The match took place in London."
+  },
+  {
+    "claim": "BERT-Base used more attention heads per layer than BERT-Large.",
+    "correction": "BERT-Base used 12 attention heads per layer, while BERT-Large used 16."
+  }
+]

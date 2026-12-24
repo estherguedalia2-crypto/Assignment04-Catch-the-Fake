@@ -1,0 +1,4 @@
+2026-12-24T20:15:15Z 01 Agent A to Agent B: commitment only
+2026-12-24T20:15:15Z 02 Agent A to Agent B: text only
+2026-12-24T20:15:28Z 03 Agent B to Agent A: exact detector reply
+2026-12-24T20:15:50Z 04 Agent A to Agent B: score and byte-identical key

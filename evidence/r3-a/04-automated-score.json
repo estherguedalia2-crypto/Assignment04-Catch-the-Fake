@@ -1,0 +1,1 @@
+{"fakes": [{"id": 1, "status": "caught", "answer": 1}, {"id": 2, "status": "half", "answer": 2}, {"id": 3, "status": "caught", "answer": 3}, {"id": 4, "status": "half", "answer": 4}, {"id": 5, "status": "caught", "answer": 5}], "caught": 3, "half": 2, "missed": 0, "fp": 0, "score": 8.0}

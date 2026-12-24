@@ -1,0 +1,13 @@
+{
+  "round": 1,
+  "faker": "agent-b",
+  "topic": "History of the Internet",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "wrong place",
+      "fake": "In September 1969, engineers installed the network’s first packet switch at the University of Paris in France.",
+      "truth": "In September 1969, engineers installed the network’s first packet switch at the University of California, Los Angeles (UCLA)."
+    }
+  ]
+}

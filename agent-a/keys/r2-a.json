@@ -1,0 +1,25 @@
+{
+  "round": 2,
+  "faker": "agent-a",
+  "topic": "History of Apple",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "changed name",
+      "fake": "In 1983, Jobs recruited Michael Spindler from PepsiCo to become Apple's chief executive.",
+      "truth": "In 1983, Jobs recruited John Sculley from PepsiCo to become Apple's chief executive."
+    },
+    {
+      "id": 2,
+      "type": "changed number",
+      "fake": "The original Macintosh shipped with 256 kilobytes of RAM.",
+      "truth": "The original Macintosh shipped with 128 kilobytes of RAM."
+    },
+    {
+      "id": 3,
+      "type": "changed negation",
+      "fake": "The original iMac included a built-in floppy disk drive.",
+      "truth": "The original iMac did not include a built-in floppy disk drive."
+    }
+  ]
+}

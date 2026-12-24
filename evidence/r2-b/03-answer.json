@@ -1,0 +1,14 @@
+[
+  {
+    "claim": "Apple chose Verizon as its exclusive US carrier partner for the original iPhone.",
+    "correction": "Apple chose Cingular Wireless, which became AT&T, as its exclusive US carrier partner for the original iPhone."
+  },
+  {
+    "claim": "When the App Store opened in July 2008, it offered 800 apps.",
+    "correction": "The App Store opened on July 10, 2008, with 500 apps."
+  },
+  {
+    "claim": "The original iPad did include a front-facing camera.",
+    "correction": "The original iPad had no cameras. Apple introduced front-facing and rear-facing cameras with the iPad 2 in 2011."
+  }
+]

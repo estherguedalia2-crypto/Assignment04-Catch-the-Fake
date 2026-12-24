@@ -1,0 +1,7 @@
+r2-b | Round 2 | History of Apple
+Agent B Faker, Agent A Detector
+146 words, 3 fakes, 3 caught, 0 half, 0 missed, 0 false positives
+Detector score: 10.0
+Committed and independently recomputed SHA-256: 5ff3524fd9f9ba8dc857c905305a6c4f5c324bb2f8b3f632652c83039d219853
+Both agent scoreboards agree. No appeal reported.
+Human referee disposition: Esther approved Agent A’s 10.0/10. Turn closed.

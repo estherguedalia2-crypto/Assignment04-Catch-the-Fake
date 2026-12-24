@@ -1,0 +1,7 @@
+r1-b | Round 1 | History of the Internet
+Agent B Faker, Agent A Detector
+101 words, 1 fake, 0 caught, 1 half, 0 missed, 0 false positives
+Raw detector score: 5.0
+Committed and independently recomputed SHA-256: f36f8129f5e6bbd269d29d6f66a95b6ccf5490fc657450289c1c19c24a66565f
+Score fields agree. Agent A requested full credit for the UCLA correction.
+Human referee disposition: Esther accepted the appeal and awarded Agent A 10.0/10. Raw automated score 5.0/10 and correction cosine 0.7402198088345306 are preserved. Turn closed.

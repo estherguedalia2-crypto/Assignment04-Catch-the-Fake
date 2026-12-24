@@ -1,0 +1,4 @@
+[
+  {"answer":2,"actor":"referee","decision":"accept_correction","reason":"Esther approved the appeal. The AlexNet paper, section 3.2, explains how single-GPU memory limitations motivated splitting AlexNet across two GPUs. https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf#page=3"},
+  {"answer":4,"actor":"referee","decision":"accept_correction","reason":"Esther approved the appeal. The researchers state that Fan Hui played AlphaGo at their London office. https://research.google/blog/alphago-mastering-the-ancient-game-of-go-with-machine-learning/"}
+]

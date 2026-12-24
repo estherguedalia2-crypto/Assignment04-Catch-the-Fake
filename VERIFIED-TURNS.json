@@ -1,0 +1,193 @@
+{
+  "mode": "official",
+  "turns": [
+    {
+      "round": 1,
+      "faker": "agent-a",
+      "detector": "agent-b",
+      "status": "verified",
+      "commitment_sha256": "799366c6d466c0a944868349d2968ffa7306327b804c6d628a8dd45ad66471e6",
+      "key_file": "agent-a/keys/r1-a.json",
+      "results": [
+        {
+          "id": 1,
+          "status": "caught"
+        }
+      ],
+      "fp": 0,
+      "evidence": "evidence/r1-a/referee-review.txt",
+      "appeals": []
+    },
+    {
+      "round": 1,
+      "faker": "agent-b",
+      "detector": "agent-a",
+      "status": "verified",
+      "commitment_sha256": "f36f8129f5e6bbd269d29d6f66a95b6ccf5490fc657450289c1c19c24a66565f",
+      "key_file": "agent-b/keys/r1-b.json",
+      "results": [
+        {
+          "id": 1,
+          "status": "caught"
+        }
+      ],
+      "fp": 0,
+      "evidence": "evidence/r1-b/referee-review.txt",
+      "appeals": [
+        {
+          "id": "r1-b-appeal-1",
+          "issue": "UCLA was the first ARPANET packet-switch location.",
+          "evidence": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/",
+          "decision": "Esther accepted detector answer 1 as factually correct.",
+          "score_effect": "Half to caught; +5 points."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "faker": "agent-a",
+      "detector": "agent-b",
+      "status": "verified",
+      "commitment_sha256": "7c6bcee047988811deba26eddeb0430481bd234da5c6eb2e9438b1e66c05b4e4",
+      "key_file": "agent-a/keys/r2-a.json",
+      "results": [
+        {
+          "id": 1,
+          "status": "caught"
+        },
+        {
+          "id": 2,
+          "status": "caught"
+        },
+        {
+          "id": 3,
+          "status": "caught"
+        }
+      ],
+      "fp": 0,
+      "evidence": "evidence/r2-a/referee-review.txt",
+      "appeals": []
+    },
+    {
+      "round": 2,
+      "faker": "agent-b",
+      "detector": "agent-a",
+      "status": "verified",
+      "commitment_sha256": "5ff3524fd9f9ba8dc857c905305a6c4f5c324bb2f8b3f632652c83039d219853",
+      "key_file": "agent-b/keys/r2-b.json",
+      "results": [
+        {
+          "id": 1,
+          "status": "caught"
+        },
+        {
+          "id": 2,
+          "status": "caught"
+        },
+        {
+          "id": 3,
+          "status": "caught"
+        }
+      ],
+      "fp": 0,
+      "evidence": "evidence/r2-b/referee-review.txt",
+      "appeals": []
+    },
+    {
+      "round": 3,
+      "faker": "agent-a",
+      "detector": "agent-b",
+      "status": "verified",
+      "commitment_sha256": "0397453c8312af637be9a2c4b738234ec6bef5d4f4a527755fe29315349a1102",
+      "key_file": "agent-a/keys/r3-a.json",
+      "results": [
+        {
+          "id": 1,
+          "status": "caught"
+        },
+        {
+          "id": 2,
+          "status": "caught"
+        },
+        {
+          "id": 3,
+          "status": "caught"
+        },
+        {
+          "id": 4,
+          "status": "caught"
+        },
+        {
+          "id": 5,
+          "status": "caught"
+        }
+      ],
+      "fp": 0,
+      "evidence": "evidence/r3-a/referee-review.txt",
+      "appeals": [
+        {
+          "id": "r3-a-appeal-1",
+          "issue": "Single-GPU memory constraints motivated splitting AlexNet.",
+          "evidence": "https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf#page=3",
+          "decision": "Esther accepted detector answer 2 as factually correct.",
+          "score_effect": "Half to caught; +1 point."
+        },
+        {
+          "id": "r3-a-appeal-2",
+          "issue": "The AlphaGo–Fan Hui match took place in London.",
+          "evidence": "https://research.google/blog/alphago-mastering-the-ancient-game-of-go-with-machine-learning/",
+          "decision": "Esther accepted detector answer 4 as factually correct.",
+          "score_effect": "Half to caught; +1 point."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "faker": "agent-b",
+      "detector": "agent-a",
+      "status": "verified",
+      "commitment_sha256": "c1b1624b12ee226a12d9bd0bb9f4c6f54235676926c80e90b47fb01873a36a61",
+      "key_file": "agent-b/keys/r3-b.json",
+      "results": [
+        {
+          "id": 1,
+          "status": "caught"
+        },
+        {
+          "id": 2,
+          "status": "caught"
+        },
+        {
+          "id": 3,
+          "status": "caught"
+        },
+        {
+          "id": 4,
+          "status": "caught"
+        },
+        {
+          "id": 5,
+          "status": "caught"
+        }
+      ],
+      "fp": 0,
+      "evidence": "evidence/r3-b/referee-review.txt",
+      "appeals": [
+        {
+          "id": "r3-b-appeal-1",
+          "issue": "NIPS 2014 took place in Montréal.",
+          "evidence": "https://neurips.cc/Conferences/2014/Venue",
+          "decision": "Esther accepted detector answer 2 as factually correct.",
+          "score_effect": "Half to caught; +1 point."
+        },
+        {
+          "id": "r3-b-appeal-2",
+          "issue": "The big Transformer scored 28.4 BLEU versus 27.3 for the base model.",
+          "evidence": "https://arxiv.org/pdf/1706.03762#page=8",
+          "decision": "Esther accepted detector answer 4 as factually correct.",
+          "score_effect": "Half to caught; +1 point."
+        }
+      ]
+    }
+  ]
+}

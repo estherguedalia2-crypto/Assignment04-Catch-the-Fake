@@ -1,0 +1,14 @@
+[
+  {
+    "claim": "In 1983, Jobs recruited Michael Spindler from PepsiCo to become Apple's chief executive.",
+    "correction": "Jobs recruited John Sculley from PepsiCo in 1983. Michael Spindler became Apple's CEO in 1993."
+  },
+  {
+    "claim": "The original Macintosh shipped with 256 kilobytes of RAM.",
+    "correction": "The original Macintosh shipped with 128 kilobytes of RAM."
+  },
+  {
+    "claim": "The original iMac included a built-in floppy disk drive.",
+    "correction": "The original iMac omitted the floppy disk drive."
+  }
+]

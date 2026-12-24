@@ -1,0 +1,25 @@
+{
+  "round": 2,
+  "faker": "agent-b",
+  "topic": "History of Apple",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "changed name",
+      "fake": "Apple chose Verizon as its exclusive US carrier partner for the original iPhone.",
+      "truth": "Apple chose Cingular as its exclusive US carrier partner for the original iPhone."
+    },
+    {
+      "id": 2,
+      "type": "changed number",
+      "fake": "When the App Store opened in July 2008, it offered 800 apps.",
+      "truth": "When the App Store opened in July 2008, it offered 500 apps."
+    },
+    {
+      "id": 3,
+      "type": "changed negation",
+      "fake": "The original iPad did include a front-facing camera.",
+      "truth": "The original iPad did not include a front-facing camera."
+    }
+  ]
+}

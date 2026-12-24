@@ -1,0 +1,13 @@
+{
+  "round": 1,
+  "faker": "agent-a",
+  "topic": "History of the Internet",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "wrong year",
+      "fake": "In 1889, Tim Berners-Lee proposed the World Wide Web at CERN.",
+      "truth": "In 1989, Tim Berners-Lee proposed the World Wide Web at CERN."
+    }
+  ]
+}

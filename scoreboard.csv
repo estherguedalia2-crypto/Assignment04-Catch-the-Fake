@@ -1,1 +1,7 @@
 round,faker,detector,N,caught,half,missed,fp,score,appeal
+1,agent-a,agent-b,1,1,0,0,0,10.0,
+1,agent-b,agent-a,1,1,0,0,0,10.0,r1-b-appeal-1
+2,agent-a,agent-b,3,3,0,0,0,10.0,
+2,agent-b,agent-a,3,3,0,0,0,10.0,
+3,agent-a,agent-b,5,5,0,0,0,10.0,"r3-a-appeal-1, r3-a-appeal-2"
+3,agent-b,agent-a,5,5,0,0,0,10.0,"r3-b-appeal-1, r3-b-appeal-2"
