@@ -2,7 +2,7 @@
 
 ## Course helper and local reference
 
-Slide h06 of `L09-Evals-Translation-Loop_slides.zip` (member `L08-Evals-Translation-Loop_slides.html`) references `../L08/judge_tools.py`. Slide b06 in that deck specifies normalized embeddings from multilingual MiniLM and dot product. Its setup prompt asks students to write the helper. No exact Lesson 08 file was found in the local course folders or in the ZIP members inspected. Instructor confirmation is pending.
+Part D page 51 references the classroom helper as `../Evals/judge_tools.py`. Slide h06 of `L09-Evals-Translation-Loop_slides.zip` (member `L08-Evals-Translation-Loop_slides.html`) calls it `../L08/judge_tools.py`. Slide b06 in that deck specifies normalized embeddings from multilingual MiniLM and dot product. Its setup prompt asks students to write the helper. No exact Lesson 08 file was found in the local course folders or in the ZIP members inspected. Instructor confirmation is pending.
 
 The existing scorer imports `embed_texts` and `cosine_similarity` from the local Lesson 09 helper. It uses the same model family as b06, computes cosine by dividing the dot product by the vector norms, and loads a pinned snapshot on CPU in offline mode. This establishes agreement with the documented cosine method. Source identity with the Lesson 08 file remains unverified. No alternate model or similarity method was introduced.
 
@@ -65,33 +65,8 @@ All files in `tests/fixtures/synthetic/` are software test data or expected asse
 3. Compare the parsed JSON outputs to `expected-score.json` and `expected-ruling-score.json`. Compare fields, classifications, counts, and numeric scores. JSON formatting and key order can differ.
 4. Record the OS, architecture, dependency versions, and pass or fail in a local setup log. If either machine disagrees, resolve the difference before sharing official results. This fixture verifies the basic path and referee override. It does not establish cross-platform equivalence for examples near the cosine thresholds.
 
-## Proposed initial commit
+## Team setup and submission handoff
 
-Review these exact paths again before staging. Keep the initial commit limited to the scaffold, tools, setup instructions, and synthetic fixtures.
+Use each student's own GitHub account and private local agent workspace. Keep helpers, model caches, credentials, and private session state out of the shared repository. The supplemental analyzer was verified with Matplotlib 3.11.2. One partner can run the final report once both have approved the evidence and the scoring environment has been verified.
 
-```text
-.gitattributes
-.gitignore
-IMPLEMENTATION-DECISIONS.md
-PARTNER-SETUP.md
-README.md
-RULES.md
-agent-a/ROLE.md
-agent-a/keys/.gitkeep
-agent-a/turns/.gitkeep
-agent-b/ROLE.md
-agent-b/keys/.gitkeep
-agent-b/turns/.gitkeep
-debate.md
-scoreboard.csv
-tests/fixtures/synthetic/answer.json
-tests/fixtures/synthetic/expected-ruling-score.json
-tests/fixtures/synthetic/expected-score.json
-tests/fixtures/synthetic/expected-sha256.txt
-tests/fixtures/synthetic/key.json
-tests/fixtures/synthetic/ruling.json
-tools/keyhash.py
-tools/score_turn.py
-```
-
-Keep the local handoff, helper distribution, package and model caches, credentials, private session state, and real competition keys outside the proposed commit. Repository creation and partner invitation remain pending.
+See [COMPETITION-PROTOCOL.md](COMPETITION-PROTOCOL.md) for the six-turn runbook and safe publication of the revealed keys, texts, and screenshots.

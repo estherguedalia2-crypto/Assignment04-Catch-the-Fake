@@ -4,7 +4,7 @@ Offline preparation only. All topics and turn artifacts are pending. The course 
 
 ## Requirements review
 
-Source is the Lesson 09 ZIP `L09-Evals-Translation-Loop_slides.zip`, member `L08-Evals-Translation-Loop_slides.html`, slides h02–h07. [RULES.md](RULES.md) matches h02–h06 on rounds, roles, difficulty, fairness, commitments, scoring, trust, and referee duties. Slide h06 also specifies mirrored role prompts, a readiness reply, and the scoreboard schema. The h07 analysis and submission requirements are summarized below. The mailbox layout and isolation controls in this document are proposed operating choices.
+Authority is Lesson 09 booklet Part D, printed pages 47–52. The companion deck is the Lesson 09 ZIP `L09-Evals-Translation-Loop_slides.zip`, member `L08-Evals-Translation-Loop_slides.html`, slides h02–h07. [RULES.md](RULES.md) matches h02–h06 on rounds, roles, difficulty, fairness, commitments, scoring, trust, and referee duties. Slide h06 also specifies mirrored role prompts, a readiness reply, and the scoreboard schema. The h07 analysis and submission requirements are summarized below. The mailbox layout and isolation controls in this document are proposed operating choices.
 
 ## Six-turn schedule
 
@@ -78,7 +78,7 @@ Keep an approved record of these items without exporting private prompts, creden
 
 A local replay used only the existing synthetic fixtures and the expected score fixture. One process delivered both sides of the replay. It did not run the scorer, launch agents, contact GitHub, or represent partner participation. It verified commitment before text, routing and message order, rejection of early reveal, duplicate and conflicting IDs, absence of a key attachment before reveal, byte-identical base64 round trip, matching digest, and mismatch after CRLF conversion. The synthetic text payload reused the text already in the key fixture.
 
-A temporary uncommitted repository using the project ignore rules also confirmed that an ordinary staging preview excludes a synthetic key placed at a per-agent key path. The project history visible locally contains only the reviewed initial commit, with empty placeholders under the agent key directories and the labeled synthetic key fixture. No repository history was changed.
+A temporary uncommitted repository using the project ignore rules also confirmed that an ordinary staging preview excludes a synthetic key placed at a per-agent key path. At the time of the replay, the project contained empty placeholders under the agent key directories and the labeled synthetic key fixture. No repository history was changed.
 
 Still unverified on the partner computer are actual GitHub access, two-machine push/pull and concurrent-push recovery, cross-platform reveal decoding, the no-web and workspace access boundaries, and identical scoring output. Exercise those with the existing synthetic fixtures only after approval and before using official data.
 
@@ -107,5 +107,20 @@ The human referee selects topics, starts rounds, inspects the scoreboard after e
 
 - Confirm the intended cosine helper and verify parity on the partner computer. Review the current local conventions for matching, duplicate and ambiguous claims, unmatched accusations, malformed answers, rounding, written acceptance, and referee overrides. See [IMPLEMENTATION-DECISIONS.md](IMPLEMENTATION-DECISIONS.md).
 - Agree how to record invalidated turns, whether to replay them, how to apply appeal changes, and how to handle a tie after the stated tie-break. Confirm how half credit enters TP and FN, how to report zero denominators, and how to rank equally difficult fake types.
-- Confirm partner access, the mailbox or alternate transport, the scoreboard reconciliation method, and which revealed artifacts may be shared. Confirm the repository layout, submission channel, and whether Part 1 is in scope.
+- Confirm partner access, the mailbox or alternate transport, the scoreboard reconciliation method, and which revealed artifacts may be shared. Submit Part D through the separate Assignment 04 activity. Keep the classroom and optional bonus files outside the competition submission.
 - After genuine play, h07 calls for `debate.png` showing each agent's per-turn detector score against round, per-agent and per-round TP/FN/FP and precision/recall, a least-caught fake-type table, and `debate.md` with the graph, tables, appeal decisions, and reflections. Submit the private GitHub link with both partners' genuine contributions in commit history.
+
+## Execution and submission handoff
+
+**Before turn 1.** Proposed mapping is Esther controls Agent A and Roni controls Agent B. Both confirm the runtime, helper and model, role prompts, agreed transport, and referee responsibilities. Use Claude Code as specified unless the instructor has approved Codex. Both verify the synthetic hash and score outputs. Run one synthetic mailbox exchange and verify that each agent can read only its current turn inputs. Keep the mailbox clone and Git credentials with the humans. A ready reply acknowledges setup. A separate human instruction starts each round.
+
+**Run in order.** Use `r1-a`, `r1-b`, `r2-a`, `r2-b`, `r3-a`, and `r3-b` as turn IDs. For each ID, follow the checklist above before starting the next. Remind the second faker to use the round's existing topic and write an independent text.
+
+1. In the faker's private workspace, save `turns/<id>.md` and `keys/<id>.json`. Using the project tools and approved Python, run `python tools/keyhash.py PRIVATE_KEY_FILE`. Save and send the digest in message 01, then send only the text in message 02.
+2. The detector returns only the claim/correction JSON list in message 03. Save the exact JSON payload as the answer file. The faker runs `python tools/score_turn.py PRIVATE_KEY_FILE ANSWER_FILE` with the approved helper on `PYTHONPATH`. Add `--adjudication RULINGS_FILE` only when there is an actual documented ruling. Save the raw result and any ruling.
+3. Send the score and byte-identical full key in message 04. With the mailbox, use the base64 payload specified above. The detector recomputes `python tools/keyhash.py RECEIVED_KEY_FILE` and compares the result with message 01. Report a mismatch to the referee and keep the invalid record out of finalized analysis until resolved.
+4. Reconcile the two records into one finalized scoreboard row for the pairing. Collect the evidence reference, confirmed false-positive count, per-fake results, and all actual appeals. Capture authentic screenshots for the README when the workflow is visible. At the end, place the verified manifest at the submission root to use relative key paths.
+
+**Publication.** Keep the six working keys outside the shared clone. After each reveal and verification, a human can copy the exact bytes into the corresponding shared `agent-a/keys/rR-a.json` or `agent-b/keys/rR-b.json`, and the reviewed text into the matching `turns/` path. The same applies to copying reviewed evidence at the end of play. Add only the exact approved file paths to `.gitignore` as exceptions, after the reveal. The key attributes disable line-ending conversion. Inspect the staged file list and compare `git show :PATH` bytes against the original SHA-256 before committing. Never force-add an ignored private file. Review the screenshot pixels for private data, unapproved keys, or unrelated session content before adding each exact screenshot path. No screenshot should be created from a synthetic replay for the submission.
+
+Esther can prepare the repository, validate her setup, organize approved evidence, and generate the final report. Roni must operate his actual agent session, participate in all scheduled role swaps, verify and record the work he performed, and make and push a genuine code contribution from his own account. Both review the referee record and reflections. The booklet checks the history and explicitly requires both partners to push code.

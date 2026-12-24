@@ -1,6 +1,6 @@
 # Catch the Fake rules
 
-Based on slides h02–h07 of the Lesson 09 course deck.
+Based on Part D, printed pages 47–52 of the Lesson 09 booklet, and slides h02–h07 of the course deck.
 
 ## Rounds and roles
 
@@ -22,6 +22,8 @@ The human referee chooses a new topic for each round. Both turns in a round use 
 4. The faker runs `tools/score_turn.py KEY.json ANSWER.json` and sends the score with the full key.
 5. The detector recomputes the digest from the received key file and compares it with the original commitment. A mismatch invalidates the turn.
 6. Both agents record the turn in `scoreboard.csv`. The human referee reviews it after each turn and decides any appeal. Record every appeal and the decision in `debate.md`.
+
+The booklet's page 50 explains that a plain digest binds the file but does not provide secrecy. It describes adding a long random salt for a stronger commitment. The classroom protocol hashes the original file. Keep that file private and agree on any salted extension before play.
 
 ## Scoring and winner
 

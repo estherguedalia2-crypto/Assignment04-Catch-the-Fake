@@ -77,9 +77,9 @@ Use a JSON object with `mode` set to `official` or `synthetic`, and a `turns` li
 | --- | --- |
 | `round`, `faker`, `detector` | Round number and agent identifiers matching the scoreboard |
 | `status` | `verified` for a closed turn that may enter the analysis |
-| `commitment_sha256`, `key_file` | Original commitment and path to the original revealed key bytes, relative to the manifest or absolute |
+| `commitment_sha256`, `key_file` | Original commitment and path to the original revealed key bytes, within the manifest directory, such as `agent-a/keys/r1-a.json` for a root-level manifest |
 | `results`, `fp` | List of `{id, status}` per fake, using `caught`, `half`, or `missed`, and the verified false-positive count |
 | `evidence` | Reference to the turn evidence and referee verification |
 | `appeals` | List of `{id, issue, evidence, decision, score_effect}`. Use an empty list if there were none. List appeal IDs in the scoreboard appeal cell in the same order, separated by comma and space. |
 
-Pending decisions include the final half-credit convention, submission layout and Part 1 scope, and how invalidated or replayed turns enter the final record. The analyzer currently requires one referee-verified turn for every scheduled pairing. Use a full-precision score in the scoreboard so the formula can be independently checked.
+Pending decisions include the final half-credit convention, scoreboard display precision, and how invalidated or replayed turns enter the final record. The submission covers Part D only. The analyzer currently requires one referee-verified turn for every scheduled pairing. Use a full-precision score in the scoreboard so the formula can be independently checked.

@@ -1,2 +1,6 @@
 # Preserve the fixture bytes used for the cross-platform hash check.
 /tests/fixtures/synthetic/* text eol=lf
+
+# Preserve revealed key bytes if their exact paths are approved for submission.
+/agent-a/keys/*.json -text
+/agent-b/keys/*.json -text

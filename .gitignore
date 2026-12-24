@@ -55,3 +55,8 @@
 
 # Competition analysis source. Generated summaries remain local.
 !/tools/analyze_competition.py
+!/tools/analysis_inputs.py
+
+# Evidence is approved one file at a time after a verified reveal.
+!/screenshots/
+/screenshots/*

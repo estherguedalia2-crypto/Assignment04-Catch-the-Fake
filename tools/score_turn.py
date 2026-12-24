@@ -75,7 +75,7 @@ def adjudications(records, count):
 
 
 def score(fakes, answers, decisions, similarity):
-    active = [index for index in range(len(answers)) if decisions.get(index) != "exclude"]
+    active = [i for i in range(len(answers)) if decisions.get(i) not in ("exclude", "false_positive")]
     candidates = []
     for answer_index in active:
         for fake_index, fake in enumerate(fakes):
@@ -88,12 +88,9 @@ def score(fakes, answers, decisions, similarity):
             matches[fake_index] = answer_index
             used.add(answer_index)
 
-    fp = sum(decisions.get(index) == "false_positive" for index in active)
+    fp = sum(decision == "false_positive" for decision in decisions.values())
     for index in active:
-        decision = decisions.get(index)
-        if index in used and decision == "false_positive":
-            raise ValueError(f"Answer {index + 1} matched a fake and cannot be a false positive")
-        if index not in used and decision != "false_positive":
+        if index not in used:
             raise ValueError(f"Unmatched answer {index + 1} requires referee adjudication")
 
     results = []
@@ -116,12 +113,13 @@ def score(fakes, answers, decisions, similarity):
     return {"fakes": results, **counts, "fp": fp, "score": total}
 
 
-def course_similarity(fakes, answers):
+def course_similarity(fakes, answers, decisions):
     os.environ.update(HF_HUB_OFFLINE="1", TRANSFORMERS_OFFLINE="1")
     from judge_tools import cosine_similarity, embed_texts
 
     texts = dict.fromkeys(text for fake in fakes for text in (fake["fake"], fake["truth"]))
-    texts.update(dict.fromkeys(text for answer in answers
+    texts.update(dict.fromkeys(text for i, answer in enumerate(answers)
+                               if decisions.get(i) not in ("exclude", "false_positive")
                                for text in (answer["claim"], answer.get("correction")) if nonblank(text)))
     vectors, _, _ = embed_texts(tuple(texts))
     embeddings = dict(zip(texts, vectors))
@@ -138,7 +136,7 @@ def main():
         answers = read_json(args.answer)
         fakes = validate(read_json(args.key), answers)
         decisions = adjudications(read_json(args.adjudication) if args.adjudication else [], len(answers))
-        result = score(fakes, answers, decisions, course_similarity(fakes, answers) if answers else None)
+        result = score(fakes, answers, decisions, course_similarity(fakes, answers, decisions) if answers else None)
     except (OSError, ImportError, ValueError, RuntimeError) as error:
         parser.error(str(error))
     print(json.dumps(result, allow_nan=False))

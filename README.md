@@ -1,10 +1,10 @@
 # Assignment 04 – Catch the Fake
 
-Two students oversee two agents that alternate planting and detecting factual errors over three rounds. The rules follow slides h02–h07 of the Lesson 09 deck, in the HTML member `L08-Evals-Translation-Loop_slides.html` of `L09-Evals-Translation-Loop_slides.zip`.
+Two students oversee two agents that alternate planting and detecting factual errors over three rounds. The rules follow Part D, printed pages 47–52 of the Lesson 09 booklet, and slides h02–h07 of the Lesson 09 deck, in the HTML member `L08-Evals-Translation-Loop_slides.html` of `L09-Evals-Translation-Loop_slides.zip`.
 
 - [RULES.md](RULES.md) defines the competition.
 - [Agent A](agent-a/ROLE.md) and [Agent B](agent-b/ROLE.md) have mirrored roles and their own `keys/` and `turns/`.
-- `tools/` is reserved for the two offline CLIs.
+- `tools/` contains the two required offline CLIs and the supplemental analysis tool.
 - [scoreboard.csv](scoreboard.csv) has the course header and awaits verified turns.
 - [debate.md](debate.md) is the analysis template. Generate `debate.png` after play.
 - [Implementation decisions](IMPLEMENTATION-DECISIONS.md) records open questions and script verification checks.
@@ -15,7 +15,7 @@ Run one agent per computer with separate accounts or local session stores. Use f
 
 The slides specify Claude Code. Codex is available for project preparation. Instructor approval is required before using Codex for either competitor.
 
-Git tracks only paths explicitly allowed in `.gitignore`. Per-agent key and turn directories contain tracked placeholder paths and ignore their working contents. The legacy root `keys/` and `turns/` are ignored. Review the contents of every file before staging. Add exact paths for authorized public-to-the-match messages and reviewed evidence once the sharing policy is settled.
+Git tracks only paths explicitly allowed in `.gitignore`. Per-agent key and turn directories contain tracked placeholder paths and ignore their working contents. The legacy root `keys/` and `turns/` are ignored. Review the contents of every file before staging. Add exact paths only for approved mailbox messages, reviewed turn texts, verified revealed keys, and submission screenshots. See [COMPETITION-PROTOCOL.md](COMPETITION-PROTOCOL.md).
 
 ## Project checklist
 
@@ -28,7 +28,15 @@ Git tracks only paths explicitly allowed in `.gitignore`. Per-agent key and turn
 - [ ] TODO Produce `debate.png` and complete the metrics, tables, and reflections in `debate.md`.
 - [ ] TODO Review the submission for private material. Submit the private GitHub repository link with both students' genuine contributions in commit history.
 
-The Part 2 submission includes rules, tools, per-agent folders, `scoreboard.csv`, `debate.png`, and `debate.md`. Confirm whether the game should sit under `debate/` in the submission repository and whether the separately listed Part 1 deliverables are in scope.
+## Assignment 04 submission
+
+Due **December 30, 2026 at 23:59**, as listed in the [Assignment 04 submission activity](https://lemida.biu.ac.il/mod/assign/view.php?id=3344949). Part D is the pair competition. The classroom exercise and optional bonus have separate activities.
+
+Submit the private repository link through the Assignment 04 activity. The checked submission includes the rules, Python tools, both agent folders, six turn texts and revealed keys, the completed scoreboard, `debate.png`, `debate.md`, and this README with actual screenshots. Both partners must contribute code and push from their own accounts so the joint work is visible in Git history.
+
+### Competition screenshots
+
+TODO Embed reviewed screenshots from the real competition and caption what each demonstrates. Suggested captures show an ordered commitment and reveal with digest verification and the completed scoreboard or graph. Part D requires screenshots in the README and gives no fixed count. Capture actual work, redact credentials and unrelated private material, and keep all unrevealed keys out of the images.
 
 ## Run the tools locally
 
