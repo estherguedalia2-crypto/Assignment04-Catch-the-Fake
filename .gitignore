@@ -3,6 +3,7 @@
 !/.gitignore
 !/README.md
 !/RULES.md
+!/COMPETITION-PROTOCOL.md
 !/IMPLEMENTATION-DECISIONS.md
 !/scoreboard.csv
 !/debate.md
@@ -51,3 +52,6 @@
 !/tests/fixtures/synthetic/expected-score.json
 !/tests/fixtures/synthetic/expected-ruling-score.json
 !/tests/fixtures/synthetic/expected-sha256.txt
+
+# Competition analysis source. Generated summaries remain local.
+!/tools/analyze_competition.py
